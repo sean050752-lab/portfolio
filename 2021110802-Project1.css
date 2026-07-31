@@ -1,0 +1,678 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Arial',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#1e293b;
+}
+
+/* Header */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:18px 0;
+    background:rgba(15,23,42,0.85);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:45px;
+}
+
+nav a{
+    color:#e2e8f0;
+    text-decoration:none;
+    font-size:15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#60a5fa;
+}
+
+/* Section */
+
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:100px 10%;
+}
+
+.section-title{
+    font-size:38px;
+    margin-bottom:35px;
+    color:#0f172a;
+}
+
+/* Home */
+
+#home{
+    justify-content:space-between;
+
+    background:
+    radial-gradient(circle at 15% 20%,
+    rgba(96,165,250,0.45), transparent 28%),
+
+    radial-gradient(circle at 85% 80%,
+    rgba(168,85,247,0.35), transparent 30%),
+
+    linear-gradient(135deg,
+    #dbeafe,
+    #eef2ff,
+    #f8fafc);
+}
+
+.home-left{
+    width:42%;
+    display:flex;
+    justify-content:center;
+}
+
+.home-left img{
+    width:330px;
+    height:420px;
+    object-fit:cover;
+    border-radius:28px;
+
+    box-shadow:
+    0 25px 60px rgba(15,23,42,0.35);
+
+    border:6px solid rgba(255,255,255,0.65);
+
+    animation:floatImage 3s ease-in-out infinite;
+}
+
+@keyframes floatImage{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+.home-right{
+    width:48%;
+    padding:45px;
+    border-radius:28px;
+
+    background:rgba(255,255,255,0.58);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 25px 60px rgba(15,23,42,0.18);
+}
+
+.home-right h1{
+    font-size:38px;
+    font-weight:800;
+    color:#0f172a;
+    margin-bottom:18px;
+    white-space:nowrap;
+}
+
+.home-right p{
+    font-size:17px;
+    line-height:1.7;
+    color:#475569;
+    margin-bottom:30px;
+}
+
+/* Button */
+
+.home-btn{
+    display:block;
+    width:100%;
+    padding:17px 0;
+    margin-bottom:15px;
+
+    border:none;
+    border-radius:16px;
+
+    background:#ffffff;
+    color:#1e293b;
+
+    font-size:15px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 8px 20px rgba(15,23,42,0.1);
+
+    transition:0.3s;
+}
+
+.home-btn:hover{
+    background:#2563eb;
+    color:white;
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 15px 30px rgba(37,99,235,0.35);
+}
+
+/* About */
+
+#about{
+    flex-direction:column;
+    background:#f8fafc;
+}
+
+.about-box{
+    width:680px;
+    padding:38px 50px;
+
+    background:white;
+
+    border-radius:24px;
+
+    box-shadow:
+    0 18px 45px rgba(15,23,42,0.12);
+
+    border-left:7px solid #2563eb;
+}
+
+.about-box p{
+    font-size:18px;
+    line-height:2.1;
+    color:#334155;
+
+    border-bottom:1px solid #e2e8f0;
+}
+
+.about-box p:last-child{
+    border-bottom:none;
+}
+
+/* Portfolio */
+
+#portfolio{
+    flex-direction:column;
+
+    background:
+    linear-gradient(rgba(15,23,42,0.88),
+    rgba(15,23,42,0.88)),
+
+    radial-gradient(circle at top left,
+    #2563eb,
+    transparent 35%),
+
+    #0f172a;
+}
+
+#portfolio .section-title{
+    color:white;
+}
+
+.card-container{
+    display:flex;
+    gap:28px;
+}
+
+.card{
+    width:260px;
+    height:190px;
+
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.18);
+    border-radius:24px;
+
+    color:white;
+    text-align:center;
+
+    display:flex;
+    flex-direction:column;   
+    overflow:hidden;        
+
+    cursor:pointer;
+
+    backdrop-filter:blur(14px);
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,0.25);
+
+    transition:0.35s;
+}
+
+.card img{
+    width:100%;
+    height:110px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:10px 0 5px;
+    font-size:16px;
+}
+
+.card p{
+    font-size:13px;
+    padding:0 10px 10px;
+    color:#e2e8f0;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.04);
+
+    background:rgba(37,99,235,0.85);
+
+    box-shadow:
+    0 25px 55px rgba(37,99,235,0.35);
+}
+
+/* Gallery Slider */
+
+#gallery{
+    flex-direction:column;
+    background:#f8fafc;
+}
+
+.slider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:25px;
+}
+
+.slide-box{
+    width:650px;
+    padding:25px;
+
+    background:white;
+
+    border-radius:26px;
+
+    text-align:center;
+
+    box-shadow:
+    0 20px 50px rgba(15,23,42,0.18);
+}
+
+.slide-box img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+
+    border-radius:18px;
+
+    margin-bottom:18px;
+}
+
+.slide-box p{
+    font-size:20px;
+    font-weight:bold;
+    color:#1e293b;
+}
+
+.slide-btn{
+    width:58px;
+    height:58px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#2563eb;
+    color:white;
+
+    font-size:22px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.slide-btn:hover{
+    background:#1d4ed8;
+    transform:scale(1.08);
+}
+
+/* Contact */
+
+#contact{
+    flex-direction:column;
+    background:#e2e8f0;
+}
+
+form{
+    width:430px;
+    padding:35px;
+
+    background:white;
+
+    border-radius:24px;
+
+    box-shadow:
+    0 18px 45px rgba(15,23,42,0.15);
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+
+    border:1px solid #cbd5e1;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    outline:none;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+.submit-btn{
+    padding:15px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.submit-btn:hover{
+    background:#1d4ed8;
+}
+
+/* Modal */
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.65);
+    backdrop-filter:blur(8px);
+    z-index:2000;
+}
+
+.modal.show{
+    display:block;
+}
+
+.modal-content{
+    width:560px;
+    padding:35px;
+    margin:9% auto;
+
+    background:
+    linear-gradient(135deg,
+    #ffffff,
+    #eff6ff);
+
+    border-radius:24px;
+
+    box-shadow:
+    0 30px 80px rgba(0,0,0,0.35);
+
+    overflow:hidden;   
+}
+
+.modal-content img{
+    width:100%;
+    max-width:100%;
+    height:auto;
+    object-fit:contain;
+    border-radius:12px;
+    margin-bottom:15px;
+    display:block;
+}
+
+.close{
+    float:right;
+    font-size:28px;
+    font-weight:bold;
+    color:#64748b;
+    cursor:pointer;
+}
+
+/* 프로젝트 상세 모달 크기 및 내부 스크롤 */
+.modal-content{
+    position:relative;
+    width:760px;
+    max-width:90%;
+    max-height:84vh;
+    margin:6vh auto;
+    padding:35px;
+    overflow-y:auto;
+    overflow-x:hidden;
+}
+
+/* 프로젝트 상세 제목과 본문 */
+.project-detail h2{
+    margin-bottom:15px;
+    color:#0f172a;
+    font-size:30px;
+}
+
+.project-detail h3{
+    margin-top:38px;
+    margin-bottom:15px;
+    color:#1e3a8a;
+    font-size:21px;
+}
+
+.project-detail p{
+    margin-bottom:15px;
+    color:#475569;
+    font-size:15px;
+    line-height:1.8;
+}
+
+.project-summary{
+    padding:18px 20px;
+    margin-bottom:25px;
+    background:#eff6ff;
+    border-left:5px solid #2563eb;
+    border-radius:10px;
+}
+
+.project-detail hr{
+    margin:25px 0;
+    border:none;
+    border-top:1px solid #cbd5e1;
+}
+
+/* 프로젝트 이미지 */
+.project-image{
+    width:100%;
+    max-width:100%;
+    max-height:600px;
+    margin:10px 0 22px;
+    padding:10px;
+    object-fit:contain;
+    display:block;
+    box-sizing:border-box;
+
+    background:#f8fafc;
+    border:1px solid #cbd5e1;
+    border-radius:14px;
+}
+
+/* 프로젝트 결과 표 */
+.project-table{
+    width:100%;
+    margin:20px 0 30px;
+    border-collapse:collapse;
+    background:white;
+}
+
+.project-table th,
+.project-table td{
+    padding:13px;
+    border:1px solid #cbd5e1;
+    text-align:center;
+}
+
+.project-table th{
+    background:#2563eb;
+    color:white;
+}
+
+.project-table tbody tr:nth-child(even){
+    background:#f1f5f9;
+}
+
+.project-table tbody tr:hover{
+    background:#dbeafe;
+}
+
+/* 설계 조건 및 프로젝트 결과 박스 */
+.info-box,
+.result-box{
+    margin:20px 0;
+    padding:18px 22px;
+    background:#eff6ff;
+    border-left:5px solid #2563eb;
+    border-radius:10px;
+}
+
+.info-box p,
+.result-box p{
+    margin:7px 0;
+}
+
+/* 모달 닫기 버튼 */
+.close{
+    position:sticky;
+    top:0;
+    float:right;
+    z-index:10;
+
+    width:40px;
+    height:40px;
+    line-height:37px;
+
+    background:white;
+    border:1px solid #cbd5e1;
+    border-radius:50%;
+
+    text-align:center;
+    cursor:pointer;
+}
+
+.close:hover{
+    color:#2563eb;
+    background:#eff6ff;
+}
+
+/* 모달 내부 스크롤바 */
+.modal-content::-webkit-scrollbar{
+    width:9px;
+}
+
+.modal-content::-webkit-scrollbar-track{
+    background:#e2e8f0;
+    border-radius:10px;
+}
+
+.modal-content::-webkit-scrollbar-thumb{
+    background:#94a3b8;
+    border-radius:10px;
+}
+
+.modal-content::-webkit-scrollbar-thumb:hover{
+    background:#64748b;
+}
+
+/* 모바일 화면 대응 */
+@media(max-width:768px){
+
+    .modal-content{
+        width:92%;
+        max-width:92%;
+        max-height:88vh;
+        margin:4vh auto;
+        padding:22px;
+        box-sizing:border-box;
+    }
+
+    .project-detail h2{
+        font-size:24px;
+    }
+
+    .project-detail h3{
+        font-size:18px;
+    }
+
+    .project-detail p{
+        font-size:14px;
+    }
+
+    .project-image{
+        max-height:400px;
+        padding:5px;
+    }
+
+    .project-table th,
+    .project-table td{
+        padding:8px 5px;
+        font-size:12px;
+    }
+}
+
+.calculation-box {
+    margin: 25px 0;
+    padding: 22px;
+    background-color: #f7f8fa;
+    border: 1px solid #d9dde3;
+    border-left: 5px solid #333;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.calculation-box h4 {
+    margin: 0 0 18px;
+}
+
+.calculation-line {
+    margin: 10px 0;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.calculation-result {
+    display: inline-block;
+    margin: 15px 0 0;
+    padding: 10px 22px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid #333;
+    border-radius: 6px;
+    background-color: #fff;
+}
